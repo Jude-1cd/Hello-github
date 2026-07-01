@@ -1,0 +1,21 @@
+.login-container {
+  width: 300px; /* set a fixed width for the login container */
+}
+.form-group { 
+  margin-bottom: 15px; /* separate each form group with some spacing */
+}
+
+.form-group label {
+  font-weight: bold; /* make the label text bold */
+}
+
+.form-group input {
+  width: 100%; /* make the input field take up the full width of its container */
+  padding: 7px; /* add some padding inside blank box */
+  border: 1px solid hsl(0, 12%, 5%); /* add a border around the input field */
+  border-radius: 4px; /* round the corners of the input field */
+}
+ body {
+    background-color: hsl(194, 76%, 72%); /* set the background color of the body */
+}
+font-family: 'se`'

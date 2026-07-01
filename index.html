@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head> 
+        <meta charset="UTF-8">
+        <title>My Web Page</title>
+        <link rel="stylesheet" href="style.css"> <!-- Link to the external CSS file -->
+    </head>
+    
+<body>
+  <div id="loginContainer" class="login-container">
+    <h1>Login Your Mental Hospital Account</h1>
+    
+      <div class="form-group">
+        <label for="email">Email Address nimo pagdali :</label>
+        <input type="email" id="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password nimo pagdali pud :</label>
+        <input type="password" id="password" required>
+      </div>
+
+      <button type="button" onclick="login()">pag login dayon</button> <!--type=button it is 
+      normal button, onlick when clicked it runs the login function-->
+  </div>
+  
+  <!-- Welcome Screen --> <!-- style display: none it means hnamee this section when the page loads -->
+  <div id="welcomeScreen" style="display: none; text-align: center; margin-top: 50px; font-family: Arial, sans-serif;">
+    <h1 id="greeting">Welcome!</h1>
+    <p>You have successfully logged in Mental Hospital.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
